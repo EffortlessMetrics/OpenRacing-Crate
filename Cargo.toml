@@ -1,0 +1,30 @@
+[package]
+name = "openracing"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/EffortlessMetrics/OpenRacing"
+homepage = "https://github.com/EffortlessMetrics/OpenRacing"
+documentation = "https://docs.rs/openracing"
+description = "Crates.io reservation for the existing OpenRacing sim-racing force-feedback and telemetry project."
+readme = "README.md"
+keywords = [
+    "racing",
+    "telemetry",
+    "force-feedback",
+    "simracing",
+    "hid",
+]
+categories = ["hardware-support", "game-development"]
+include = [
+    "Cargo.toml",
+    "README.md",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+    "src/lib.rs",
+]
+
+[lib]
+name = "openracing"
+path = "src/lib.rs"
